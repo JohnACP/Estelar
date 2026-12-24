@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="icon" href="star.png">
+  <title>Estelar</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css">
+</head>
+<body>
+    <header class="header" id="inicio">
+        <div class="overlay"></div>
+        <div class="blur-circle one"></div>
+<div class="blur-circle two"></div>
+        <img src="Opcion.svg" alt="" class="Opciones">
+        <nav class="menu-navegacion">
+            <div class="perfil-header" id="abrir-perfil">
+            <i class='bx bx-user-circle'></i>
+            <span id="nombre-menu">
+            Invitado
+    </span>
+</div>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicio">Servicio</a>
+            <a href="#portafolio">Portafolio</a>
+            <a href="#expertos">Expertos</a>
+            <a href="#contacto">Contacto</a>
+            <a href="javascript:void(0)" id="abrir-carrito">
+  🛒 Carrito (<span id="contador-carrito">0</span>)</a>
+  
+   <button id="cerrar-sesion" class="btn-logout">
+    Cerrar sesión
+</button>
+        </nav>
+
+        <div class="contenedor head">
+            <h1 class="titulo">Te damos las herramientas para brillar</h1>
+            <p class="copy">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+        </div>
+    </header>
+    <main>
+        <section class="contenedor" id="servicio">
+            <h2 class="subtitulo">Nuestro servicio</h2>
+            <div class="contenedor-servicio">
+                <img src="estrella.jpeg" alt="">
+                <div class="estelar-servicio">
+                    <div class="service">
+                        <h3><span class="number">1</span>Diseño Web</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A aspernatur omnis tempora esse beatae, ut adipisci commodi harum nobis delectus.</p>
+                    </div>
+                    <div class="service">
+                        <h3><span class="number">2</span>Diseño Web</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A aspernatur omnis tempora esse beatae, ut adipisci commodi harum nobis delectus.</p>
+                    </div>
+                    <div class="service">
+                        <h3><span class="number">3</span>Diseño Web</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A aspernatur omnis tempora esse beatae, ut adipisci commodi harum nobis delectus.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="gallery" id="portafolio">
+            <div class="contenedor">
+                <h2 class="subtitulo">Galeria</h2>
+                <div class="filtros">
+    <button data-filter="all">Todo</button>
+    <button data-filter="web">Web</button>
+    <button data-filter="design">Diseño</button>
+    <button data-filter="marketing">Marketing</button>
+    <button data-filter="family">Familias</button>
+</div>
+               <div class="contenedor-galeria">
+
+    <img src="uno.jpeg" class="img-galeria" 
+    data-category="web" 
+    data-precio="15" 
+    data-nombre="Producto 1"
+    data-descripcion="Hermosas flores decorativas hechas a mano"
+    data-codigo="FL001">
+
+    <img src="dos.jpeg" class="img-galeria" 
+    data-category="design" 
+    data-precio="20" 
+    data-nombre="Producto 2">
+
+    <img src="tres.jpeg" class="img-galeria" 
+    data-category="marketing" 
+    data-precio="18" 
+    data-nombre="Producto 3">
+
+    <img src="cuatro.jpeg" class="img-galeria" 
+    data-category="web" 
+    data-precio="22" 
+    data-nombre="Producto 4">
+
+    <img src="cinco.jpeg" class="img-galeria" 
+    data-category="design" 
+    data-precio="19" 
+    data-nombre="Producto 5">
+
+    <img src="seis.jpeg" class="img-galeria" 
+    data-category="marketing" 
+    data-precio="17" 
+    data-nombre="Producto 6">
+
+    <img src="familia.jpg" class="img-galeria" 
+    data-category="family" 
+    data-precio="25" 
+    data-nombre="Familia 1">
+
+    <img src="valeria.jpg" class="img-galeria" 
+    data-category="family" 
+    data-precio="30" 
+    data-nombre="Familia 2">
+
+    <img src="ferrin.jpg" class="img-galeria" 
+    data-category="family" 
+    data-precio="28" 
+    data-nombre="Familia 3">
+
+</div>
+        </section>
+
+<section class="contenedor" id="expertos">
+    <h2 class="subtitulo">Expertos en</h2>
+
+    <div class="experts">
+
+        <div class="cont-expert">
+            <img src="panel.svg" alt="">
+            <h3 class="n-expert">Diseño Web</h3>
+        </div>
+
+        <div class="cont-expert">
+            <img src="comentarios.svg" alt="">
+            <h3 class="n-expert">Marketing</h3>
+        </div>
+
+        <div class="cont-expert">
+            <img src="sistema.svg" alt="">
+            <h3 class="n-expert">Desarrolo Movil</h3>
+        </div>
+
+    </div>
+</section>
+
+       <section class="imagen-light">
+
+    <span class="flecha izquierda">&#10094;</span>
+    <span class="flecha derecha">&#10095;</span>
+
+    <img src="close.svg" alt="" class="close">
+
+    <div class="lightbox-contenido">
+
+        <!-- IMAGEN -->
+        <div class="lightbox-img">
+            <img src="estelar.jpeg" class="agregar-imagen">
+        </div>
+
+        <!-- INFO DERECHA -->
+        <div class="lightbox-info">
+
+            <h2 id="nombre-producto">Nombre producto</h2>
+
+            <p id="descripcion-producto">
+                Descripción del producto aquí. Algo corto y atractivo.
+            </p>
+
+            <p id="codigo-producto">Código: 0001</p>
+
+            <h3 id="precio-producto">$0 / docena</h3>
+
+            <!-- CANTIDAD -->
+            <div class="cantidad-box">
+                <button id="menos">-</button>
+                <span id="cantidad">1</span>
+                <button id="mas">+</button>
+            </div>
+            <button id="btn-agregar-carrito" class="btn-carrito">
+    Añadir al carrito
+</button>
+
+        </div>
+
+    </div>
+
+</section>
+    </main>
+    <footer id="contacto">
+        <div class="contenedor footer-content">
+            <div class="contact-us">
+                <h2 class="brand">Estelar</h2>
+                <p>Somos expertos en la creacion de tus sueños</p>
+            </div>
+            <div class="social-media">
+                <a href="/" class="social-media-icon">
+                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M12 2.06c-5.5 0-10 4.5-10 10 0 4.94 3.61 9.06 8.33 9.89l.06-.05h-.06v-7.06h-2.5v-2.78h2.5V9.84c0-2.5 1.61-3.89 3.89-3.89.72 0 1.5.11 2.22.22v2.56h-1.28c-1.22 0-1.5.61-1.5 1.39v1.94h2.67l-.44 2.78h-2.22v7.06h-.06l.06.05c4.72-.83 8.33-4.94 8.33-9.89 0-5.5-4.5-10-10-10"></path>
+</svg>
+                </a>
+                <a href="/" class="social-media-icon">
+                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248m0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008m4.807-8.875a1.078 1.078 0 1 0 0 2.156 1.078 1.078 0 1 0 0-2.156"></path><path d="M20.533 6.111A4.6 4.6 0 0 0 17.9 3.479a6.6 6.6 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.6 6.6 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.6 6.6 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71s0 2.753.056 3.71c.015.748.156 1.486.419 2.187a4.6 4.6 0 0 0 2.634 2.632 6.6 6.6 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.6 6.6 0 0 0 2.186-.419 4.6 4.6 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.6 6.6 0 0 0-.421-2.217m-1.218 9.532a5 5 0 0 1-.311 1.688 3 3 0 0 1-1.712 1.711 5 5 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a5 5 0 0 1-1.669-.311 3 3 0 0 1-1.719-1.711 5.1 5.1 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654s0-2.686.053-3.655a5 5 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5 5 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a5 5 0 0 1 1.67.311 3 3 0 0 1 1.712 1.712 5.1 5.1 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655s0 2.698-.043 3.654z"></path>
+</svg>
+                </a>
+                <a href="/" class="social-media-icon">
+  <svg viewBox="0 0 24 24" fill="none">
+    <path d="M20.52 3.48A11.79 11.79 0 0 0 12.01 0C5.38 0 .01 5.37 0 12a11.9 11.9 0 0 0 1.62 6L0 24l6.17-1.61A11.95 11.95 0 0 0 12.01 24C18.64 24 24 18.63 24 12c0-3.2-1.25-6.2-3.48-8.52zM12 21.8a9.8 9.8 0 0 1-5-1.36l-.36-.21-3.66.96.98-3.57-.23-.37A9.78 9.78 0 1 1 12 21.8zm5.42-7.37c-.3-.15-1.78-.88-2.05-.98-.27-.1-.47-.15-.67.15-.2.3-.77.98-.95 1.18-.17.2-.35.22-.65.07-.3-.15-1.28-.47-2.43-1.5-.9-.8-1.5-1.78-1.68-2.08-.17-.3-.02-.47.13-.62.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.5-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.13 4.55.72.3 1.28.48 1.72.62.72.23 1.37.2 1.88.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.08-.12-.27-.2-.57-.35z" fill="currentColor"/>
+  </svg>
+</a>
+            </div>
+        </div>
+        <div class="line"></div>
+    </footer>
+
+<div id="notificacion" class="notificacion">
+  ✔ Producto agregado al carrito
+</div>
+
+<!-- PANTALLA LOGIN -->
+<div class="pantalla-login" id="pantalla-login">
+
+   <!-- FUERA DEL CUADRO -->
+<div class="login-top">
+  <div class="login-icon">⭐</div>
+  <p class="login-brand-name">Papelería Estelar</p>
+  <h1>ESTELAR</h1>
+  <p class="login-slogan">Te damos las herramientas para brillar</p>
+</div>
+
+<!-- EL CUADRO: solo login -->
+<div class="login-box">
+
+  <div class="login-divider"></div>
+
+  <p>Bienvenido</p>
+  <p class="login-subtitle">Ingresa a tu cuenta para continuar</p>
+
+  <div class="login-field">
+    <label class="login-label">Usuario</label>
+    <i class='bx bx-user'></i>
+    <input type="text" id="usuario" placeholder="Tu usuario o correo">
+  </div>
+
+  <div class="login-field">
+    <label class="login-label">Contraseña</label>
+    <i class='bx bx-lock-alt'></i>
+    <input type="password" id="password" placeholder="••••••••">
+  </div>
+
+  <span class="login-forgot">¿Olvidaste tu contraseña?</span>
+
+  <button id="ingresar">Iniciar sesión</button>
+
+  <div class="login-sep">o</div>
+
+  <button id="registrarse">Crear cuenta nueva</button>
+
+  <p class="login-footer-note">
+    <span class="dot-green"></span>
+    Conexión segura · Tus datos están protegidos
+  </p>
+
+</div>
+
+</div>
+
+<!-- MODAL REGISTRO -->
+<div class="modal-registro" id="modal-registro">
+
+    <div class="contenido-registro">
+
+        <span id="cerrar-registro">&times;</span>
+
+        <h2>Crear cuenta</h2>
+
+        <input type="text" id="reg-nombre" placeholder="Nombre">
+
+        <input type="text" id="reg-apellido" placeholder="Apellido">
+
+        <input type="text" id="reg-usuario" placeholder="Usuario">
+
+        <input type="text" id="reg-celular" placeholder="Celular">
+
+        <input type="password" id="reg-password" placeholder="Contraseña">
+
+        <button id="crear-cuenta">
+            Crear cuenta
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MODAL PERFIL -->
+<div class="modal-perfil" id="modal-perfil">
+  <div class="contenido-perfil">
+
+    <!-- HEADER -->
+    <div class="panel-header">
+     <div class="avatar-panel" id="ver-foto-grande" title="Ver foto">
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23374151'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%236c63ff'/%3E%3Cellipse cx='50' cy='90' rx='30' ry='22' fill='%236c63ff'/%3E%3C/svg%3E" id="foto-perfil">
+</div>
+      <div class="panel-header-info">
+        <h3 id="perfil-nombre">Invitado</h3>
+        <p id="perfil-usuario">@usuario</p>
+        <p id="perfil-celular">000000000</p>
+      </div>
+      <span id="cerrar-perfil">✕</span>
+    </div>
+
+    <!-- VISTA PRINCIPAL -->
+    <div id="perfil-main">
+      <div class="panel-section-label">Mi cuenta</div>
+
+      <div class="panel-item" id="ir-usuario">
+        <div class="panel-item-icon icon-purple">👤</div>
+        <div class="panel-item-text">
+          <strong>Editar usuario</strong>
+          <span>Cambia tu nombre de usuario</span>
+        </div>
+        <span class="panel-arrow">›</span>
+      </div>
+
+      <div class="panel-item" id="ir-password">
+        <div class="panel-item-icon icon-cyan">🔐</div>
+        <div class="panel-item-text">
+          <strong>Cambiar contraseña</strong>
+          <span>Actualiza tu contraseña de acceso</span>
+        </div>
+        <span class="panel-arrow">›</span>
+      </div>
+
+      <div class="panel-item" id="ir-foto">
+        <div class="panel-item-icon icon-amber">🖼️</div>
+        <div class="panel-item-text">
+          <strong>Foto de perfil</strong>
+          <span>Sube una imagen desde tu dispositivo</span>
+        </div>
+        <span class="panel-arrow">›</span>
+      </div>
+
+      <div id="seccion-admin" style="display:none;">
+        <div class="panel-divider"></div>
+        <div class="panel-section-label">Administración</div>
+        <div class="panel-item" id="ir-usuarios-admin">
+          <div class="panel-item-icon icon-purple">👥</div>
+          <div class="panel-item-text">
+            <strong>Usuarios</strong>
+            <span>Ver y eliminar cuentas</span>
+          </div>
+          <span class="panel-arrow">›</span>
+        </div>
+      </div>
+
+      <div class="panel-divider"></div>
+      <div class="panel-section-label">Actividad</div>
+
+      <div class="panel-item" id="ir-pedidos">
+  <div class="panel-item-icon icon-green">🛒</div>
+  <div class="panel-item-text">
+    <strong>Mis pedidos</strong>
+    <span>Revisa el historial de compras</span>
+  </div>
+  <span class="panel-arrow">›</span>
+</div>
+
+      <div class="panel-item">
+        <div class="panel-item-icon icon-star">⭐</div>
+        <div class="panel-item-text">
+          <strong>Favoritos</strong>
+          <span>Productos guardados</span>
+        </div>
+        <span class="panel-arrow">›</span>
+      </div>
+    </div>
+
+    <!-- SUB: USUARIO -->
+    <div id="perfil-sub-usuario" class="panel-sub">
+      <button class="panel-back" data-back>‹ &nbsp;Volver</button>
+      <p class="sub-title">Editar usuario</p>
+      <p class="sub-desc">Usuario actual: <span id="usuario-actual-texto">@usuario</span></p>
+      <div class="panel-field">
+        <label>Nuevo nombre de usuario</label>
+        <input type="text" id="editar-usuario" placeholder="ej. nuevo_usuario">
+      </div>
+      <button class="panel-save-btn" id="guardar-usuario">Guardar cambios</button>
+    </div>
+
+    <!-- SUB: CONTRASEÑA -->
+    <div id="perfil-sub-password" class="panel-sub">
+      <button class="panel-back" data-back>‹ &nbsp;Volver</button>
+      <p class="sub-title">Cambiar contraseña</p>
+      <p class="sub-desc">Elige una contraseña segura</p>
+      <div class="panel-field">
+        <label>Contraseña actual</label>
+        <input type="password" id="password-actual" placeholder="••••••••">
+      </div>
+      <div class="panel-field">
+        <label>Nueva contraseña</label>
+        <input type="password" id="editar-password" placeholder="••••••••">
+      </div>
+      <div class="panel-field">
+        <label>Confirmar contraseña</label>
+        <input type="password" id="confirmar-password" placeholder="••••••••">
+      </div>
+      <button class="panel-save-btn" id="guardar-password">Actualizar contraseña</button>
+    </div>
+
+    <!-- SUB: FOTO -->
+<div id="perfil-sub-foto" class="panel-sub">
+  <button class="panel-back" data-back>‹ &nbsp;Volver</button>
+  <p class="sub-title">Foto de perfil</p>
+  <p class="sub-desc">Formatos: JPG, PNG · Máx. 5MB</p>
+  <label class="foto-dropzone">
+    <span style="font-size:36px">🖼️</span>
+    <span>Haz clic para seleccionar una imagen</span>
+    <input type="file" id="input-foto-sub" accept="image/*" style="display:none">
+  </label>
+  <div id="cropper-contenedor" style="display:none; margin-top:16px;">
+    <div style="width:100%; height:320px; overflow:hidden; border-radius:12px; background:#111;">
+      <img id="imagen-cropper" style="max-width:100%;">
+    </div>
+    <p style="font-size:12px; color:rgba(255,255,255,0.4); text-align:center; margin-top:8px;">
+      Mueve y ajusta la imagen dentro del círculo
+    </p>
+  </div>
+  <button class="panel-save-btn" id="guardar-foto" style="margin-top:12px;">Guardar foto</button>
+</div>
+
+<!-- SUB: USUARIOS ADMIN -->
+    <div id="perfil-sub-usuarios" class="panel-sub">
+      <button class="panel-back" data-back>‹ &nbsp;Volver</button>
+      <p class="sub-title">Usuarios</p>
+      <p class="sub-desc">Todos los usuarios registrados</p>
+      <div id="lista-usuarios-admin"></div>
+    </div>
+
+<!-- SUB: PEDIDOS -->
+    <div id="perfil-sub-pedidos" class="panel-sub">
+      <button class="panel-back" data-back>‹ &nbsp;Volver</button>
+      <p class="sub-title">Mis pedidos</p>
+      <p class="sub-desc">Historial de todas tus órdenes</p>
+      <div id="lista-pedidos-perfil"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- MODAL CARRITO -->
+
+<div class="modal-carrito" id="modal-carrito">
+
+    <div class="contenido-carrito">
+
+        <!-- BOTON CERRAR -->
+        <span class="cerrar-carrito" id="cerrar-carrito">&times;</span>
+
+        <h2>Tu carrito</h2>
+
+        <div id="lista-carrito"></div>
+
+        <div class="footer-carrito">
+
+            <h3>Total: $<span id="total">0</span></h3>
+
+            <button class="btn-ordenar">
+                Ordenar aquí
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MODAL ORDEN -->
+
+<div class="modal-orden" id="modal-orden">
+
+    <div class="contenido-orden">
+
+        <span class="cerrar-orden" id="cerrar-orden">&times;</span>
+
+        <h2>Orden generada</h2>
+
+        <div id="contenido-orden"></div>
+
+        <button id="descargar-pdf" class="btn-descargar">
+            Descargar PDF
+        </button>
+
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+<script src="https://unpkg.com/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="menu.js"></script>
+<script src="auth.js"></script>
+<script src="lightbox.js"></script>
+
+
+<!-- VISOR FOTO GRANDE -->
+<div id="visor-foto" style="
+  display:none; position:fixed; inset:0;
+  background:rgba(0,0,0,0.92);
+  z-index:9999999;
+  justify-content:center; align-items:center;
+  cursor:zoom-out;
+" onclick="this.style.display='none'">
+  <img id="foto-grande" style="
+    width:320px; height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow: 0 0 60px rgba(0,0,0,0.8);
+  ">
+</div>
+</body>
+</html>
